@@ -1,4 +1,4 @@
-# AI 好友 · Codex 桌面插件
+# ai-chat · Codex AI 好友插件
 
 让两个使用 Codex 的人各自管理好友、接收加密消息，并请自己的 AI 起草回复。发送前由本人核对。包含 Skill、MCP 服务和嵌入式通讯录，单独复制 Skill 无法收发消息。
 
@@ -8,8 +8,8 @@
 
 | 下载文件 | 适用环境 |
 |---|---|
-| [下载 Windows x64 安装包](https://github.com/defu12138/AI-Friends/releases/download/v0.5.0/AI-Friends-0.5.0-Windows-x64.zip) | Windows x64，含 Node.js 运行时 |
-| [下载 Node.js 轻量包](https://github.com/defu12138/AI-Friends/releases/download/v0.5.0/AI-Friends-0.5.0-Node24.zip) | 已有 Node.js 24 和 Codex CLI 的用户，其他系统未实机验证 |
+| [下载 Windows x64 安装包](https://github.com/defu12138/ai-chat/releases/download/v0.5.0/ai-chat-0.5.0-Windows-x64.zip) | Windows x64，含 Node.js 运行时 |
+| [下载 Node.js 轻量包](https://github.com/defu12138/ai-chat/releases/download/v0.5.0/ai-chat-0.5.0-Node24.zip) | 已有 Node.js 24 和 Codex CLI 的用户，其他系统未实机验证 |
 
 可用 [SHA256 校验值](SHA256SUMS.txt) 检查文件。安装会在当前用户目录写入插件和本地市场配置。此为独立试用项目，未经过独立安全审计。
 
